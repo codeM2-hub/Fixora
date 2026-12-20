@@ -5,7 +5,7 @@ An autonomous multi-agent system built with **FastAPI**, **LangGraph**, **LlamaI
 ## Live Production URLs
 
 - **Frontend (Vercel)**: https://frontend-blush-mu-73.vercel.app
-- **Backend API (Railway)**: https://fixora-api-production.up.railway.app
+- **Backend API (Railway)**: https://fixora-api-production.up.railway.app (opens a status message, `{"service": "Fixora", "status": "running"}`, because this is an API with no web page)
 - **Backend Health Check**: https://fixora-api-production.up.railway.app/health (`{"status": "ok"}`)
 - **Swagger API Documentation**: https://fixora-api-production.up.railway.app/docs
 - **GitHub Repository**: https://github.com/codeM2-hub/Fixora
